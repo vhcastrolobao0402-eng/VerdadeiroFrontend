@@ -16,7 +16,7 @@ export class App implements OnInit {
   carregando = signal(true); // ✅ adicionado
 
   constructor(private http: HttpClient) {
-    this.apiURL = 'https://backenddarapazeada.onrender.com';
+    this.apiURL = 'https://frontend-ncuk.onrender.com';
   }
 
   ngOnInit() {
